@@ -8,7 +8,9 @@
 
 `cd anvils-demo`
 
+
 ## Put the information to get the latest centos 7
+
 
 Modify Vagrantfile:
 
@@ -19,7 +21,9 @@ to put these values (in date of the 7th of sept., 2019)
 
 ̀`config.vm.box = "bento/centos-7"`
 
+
 ## Modify the scripts install-rundeck.sh and add-projects.sh
+
 
 Comment in "add-project.sh" line 3:
 `#set -eu`
@@ -34,9 +38,12 @@ Also modify the file "install-rundeck.sh" to have:
 `if ! grep "Grails application running" /var/log/rundeck/service.log`
 line 144
 
+
 ## Launch the VM rundeck
 
+
 vagrant up rundeck
+
 
 ## Log in rundeck
 
