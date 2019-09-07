@@ -61,10 +61,16 @@ http://192.168.50.2:4440/
 The downloaded bentos/centos-7 files are located in ~/.vagrant.d/boxes/bento-VAGRANTSLASH-centos-7/201907.24.0/virtualbox/:
 
 `ls ~/.vagrant.d/boxes/bento-VAGRANTSLASH-centos-7/201907.24.0/virtualbox/
+
 box.ovf
+
 box_update_check
+
 centos-7.6-x86_64-disk001.vmdk
+
 metadata.json
+
 Vagrantfile
+
 `
 
