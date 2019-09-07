@@ -48,9 +48,11 @@ line 144
 
 ## Launch the VM rundeck
 
-
+Start the VM, 1rst launch runs provisionning:
 `vagrant up rundeck`
 
+SSH in the VM:
+`vagrant ssh rundeck`
 
 ## Log in rundeck
 
@@ -70,7 +72,10 @@ centos-7.6-x86_64-disk001.vmdk
 
 metadata.json
 
-Vagrantfile
+Vagrantfile`
 
-`
 
+## More information
+
+Rundeck Acme Anvils tutorial: 
+https://docs.rundeck.com/docs/tutorials/index.html
